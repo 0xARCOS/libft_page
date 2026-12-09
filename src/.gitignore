@@ -1,0 +1,5 @@
+*.o
+*.a
+a.out
+split_tester
+.DS_Store
